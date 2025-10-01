@@ -1,0 +1,28 @@
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <h1>KartikShop</h1>
+    </div>
+    
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="text" placeholder="Search products...">
+        <button class="search-btn">🔍</button>
+      </div>
+      
+      <button class="cart-btn" (click)="openCart()">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" *ngIf="cartService.getCartItemCount() > 0">{{ cartService.getCartItemCount() }}</span>
+      </button>
+    </div>
+  </div>
+</header>
